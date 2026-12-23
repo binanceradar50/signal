@@ -1,0 +1,6 @@
+Upgraded v2 Package:
+- Fixed archive_trade() call on every HIT/LOSS into data/archive/trades_YYYY-MM-DD.jsonl
+- Raised history retention cap to 50,000 per model
+- Added data/daily_calibration.json generator for daily review
+- Included .github/workflows/persist.yml at package root
+- Added JSON backup export button in web/index.html
