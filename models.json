@@ -1,502 +1,612 @@
-[
-  {
-    "id": 1,
-    "name": "EMA 9/21 Micro Cross",
-    "cat": "Trend & Momentum",
-    "desc": "Fast EMA crossover capturing early intraday shifts.",
-    "logic": "ema_cross",
-    "targetMul": 1.0,
-    "riskMul": 0.85,
-    "discount": 0.0012
+{
+  "updated_at": "00:00:00",
+  "scanned_pairs": 0,
+  "params": {
+    "1": {
+      "targetMul": 1.0,
+      "riskMul": 0.85,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "2": {
+      "targetMul": 1.15,
+      "riskMul": 0.85,
+      "discount": 0.001,
+      "learn_events": 0
+    },
+    "3": {
+      "targetMul": 1.2,
+      "riskMul": 0.9,
+      "discount": 0.0014,
+      "learn_events": 0
+    },
+    "4": {
+      "targetMul": 1.35,
+      "riskMul": 0.95,
+      "discount": 0.0018,
+      "learn_events": 0
+    },
+    "5": {
+      "targetMul": 1.4,
+      "riskMul": 1.0,
+      "discount": 0.0008,
+      "learn_events": 0
+    },
+    "6": {
+      "targetMul": 1.1,
+      "riskMul": 0.8,
+      "discount": 0.0015,
+      "learn_events": 0
+    },
+    "7": {
+      "targetMul": 1.25,
+      "riskMul": 0.85,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "8": {
+      "targetMul": 1.3,
+      "riskMul": 0.9,
+      "discount": 0.0016,
+      "learn_events": 0
+    },
+    "9": {
+      "targetMul": 0.95,
+      "riskMul": 0.78,
+      "discount": 0.001,
+      "learn_events": 0
+    },
+    "10": {
+      "targetMul": 1.15,
+      "riskMul": 0.85,
+      "discount": 0.0013,
+      "learn_events": 0
+    },
+    "11": {
+      "targetMul": 0.95,
+      "riskMul": 0.8,
+      "discount": 0.002,
+      "learn_events": 0
+    },
+    "12": {
+      "targetMul": 0.85,
+      "riskMul": 0.75,
+      "discount": 0.0016,
+      "learn_events": 0
+    },
+    "13": {
+      "targetMul": 1.0,
+      "riskMul": 0.82,
+      "discount": 0.0018,
+      "learn_events": 0
+    },
+    "14": {
+      "targetMul": 1.05,
+      "riskMul": 0.82,
+      "discount": 0.0015,
+      "learn_events": 0
+    },
+    "15": {
+      "targetMul": 1.1,
+      "riskMul": 0.85,
+      "discount": 0.0022,
+      "learn_events": 0
+    },
+    "16": {
+      "targetMul": 0.95,
+      "riskMul": 0.8,
+      "discount": 0.0015,
+      "learn_events": 0
+    },
+    "17": {
+      "targetMul": 0.9,
+      "riskMul": 0.78,
+      "discount": 0.0014,
+      "learn_events": 0
+    },
+    "18": {
+      "targetMul": 1.0,
+      "riskMul": 0.8,
+      "discount": 0.0017,
+      "learn_events": 0
+    },
+    "19": {
+      "targetMul": 1.05,
+      "riskMul": 0.84,
+      "discount": 0.0016,
+      "learn_events": 0
+    },
+    "20": {
+      "targetMul": 1.15,
+      "riskMul": 0.85,
+      "discount": 0.0015,
+      "learn_events": 0
+    },
+    "21": {
+      "targetMul": 1.45,
+      "riskMul": 0.95,
+      "discount": 0.001,
+      "learn_events": 0
+    },
+    "22": {
+      "targetMul": 1.35,
+      "riskMul": 0.92,
+      "discount": 0.0011,
+      "learn_events": 0
+    },
+    "23": {
+      "targetMul": 1.3,
+      "riskMul": 0.9,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "24": {
+      "targetMul": 1.2,
+      "riskMul": 0.85,
+      "discount": 0.001,
+      "learn_events": 0
+    },
+    "25": {
+      "targetMul": 1.25,
+      "riskMul": 0.88,
+      "discount": 0.0009,
+      "learn_events": 0
+    },
+    "26": {
+      "targetMul": 1.3,
+      "riskMul": 0.9,
+      "discount": 0.0011,
+      "learn_events": 0
+    },
+    "27": {
+      "targetMul": 1.4,
+      "riskMul": 0.95,
+      "discount": 0.0013,
+      "learn_events": 0
+    },
+    "28": {
+      "targetMul": 1.25,
+      "riskMul": 0.88,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "29": {
+      "targetMul": 1.35,
+      "riskMul": 0.92,
+      "discount": 0.0008,
+      "learn_events": 0
+    },
+    "30": {
+      "targetMul": 1.15,
+      "riskMul": 0.85,
+      "discount": 0.0022,
+      "learn_events": 0
+    },
+    "31": {
+      "targetMul": 1.1,
+      "riskMul": 0.82,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "32": {
+      "targetMul": 1.15,
+      "riskMul": 0.85,
+      "discount": 0.0014,
+      "learn_events": 0
+    },
+    "33": {
+      "targetMul": 1.05,
+      "riskMul": 0.82,
+      "discount": 0.0016,
+      "learn_events": 0
+    },
+    "34": {
+      "targetMul": 1.2,
+      "riskMul": 0.85,
+      "discount": 0.001,
+      "learn_events": 0
+    },
+    "35": {
+      "targetMul": 1.1,
+      "riskMul": 0.82,
+      "discount": 0.0013,
+      "learn_events": 0
+    },
+    "36": {
+      "targetMul": 1.2,
+      "riskMul": 0.86,
+      "discount": 0.002,
+      "learn_events": 0
+    },
+    "37": {
+      "targetMul": 0.95,
+      "riskMul": 0.78,
+      "discount": 0.0011,
+      "learn_events": 0
+    },
+    "38": {
+      "targetMul": 1.15,
+      "riskMul": 0.82,
+      "discount": 0.0015,
+      "learn_events": 0
+    },
+    "39": {
+      "targetMul": 0.9,
+      "riskMul": 0.75,
+      "discount": 0.0009,
+      "learn_events": 0
+    },
+    "40": {
+      "targetMul": 1.3,
+      "riskMul": 0.9,
+      "discount": 0.0016,
+      "learn_events": 0
+    },
+    "41": {
+      "targetMul": 1.1,
+      "riskMul": 0.82,
+      "discount": 0.0014,
+      "learn_events": 0
+    },
+    "42": {
+      "targetMul": 0.85,
+      "riskMul": 0.72,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "43": {
+      "targetMul": 1.15,
+      "riskMul": 0.82,
+      "discount": 0.0013,
+      "learn_events": 0
+    },
+    "44": {
+      "targetMul": 1.05,
+      "riskMul": 0.8,
+      "discount": 0.0014,
+      "learn_events": 0
+    },
+    "45": {
+      "targetMul": 1.2,
+      "riskMul": 0.85,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "46": {
+      "targetMul": 1.1,
+      "riskMul": 0.82,
+      "discount": 0.0013,
+      "learn_events": 0
+    },
+    "47": {
+      "targetMul": 1.0,
+      "riskMul": 0.78,
+      "discount": 0.0012,
+      "learn_events": 0
+    },
+    "48": {
+      "targetMul": 0.8,
+      "riskMul": 0.68,
+      "discount": 0.001,
+      "learn_events": 0
+    },
+    "49": {
+      "targetMul": 1.65,
+      "riskMul": 0.82,
+      "discount": 0.002,
+      "learn_events": 0
+    },
+    "50": {
+      "targetMul": 1.1,
+      "riskMul": 0.8,
+      "discount": 0.0014,
+      "learn_events": 0
+    }
   },
-  {
-    "id": 2,
-    "name": "Triple EMA (8/13/21)",
-    "cat": "Trend & Momentum",
-    "desc": "Stacked Fibonacci EMA alignment confirming directional flow.",
-    "logic": "triple_ema",
-    "targetMul": 1.15,
-    "riskMul": 0.85,
-    "discount": 0.001
+  "stats": {
+    "1": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "2": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "3": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "4": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "5": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "6": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "7": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "8": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "9": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "10": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "11": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "12": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "13": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "14": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "15": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "16": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "17": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "18": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "19": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "20": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "21": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "22": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "23": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "24": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "25": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "26": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "27": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "28": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "29": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "30": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "31": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "32": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "33": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "34": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "35": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "36": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "37": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "38": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "39": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "40": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "41": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "42": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "43": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "44": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "45": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "46": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "47": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "48": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "49": {
+      "generated": 0,
+      "skipped": 0
+    },
+    "50": {
+      "generated": 0,
+      "skipped": 0
+    }
   },
-  {
-    "id": 3,
-    "name": "MACD Histogram Surge",
-    "cat": "Trend & Momentum",
-    "desc": "Accelerating positive momentum divergence in ticks.",
-    "logic": "macd_hist",
-    "targetMul": 1.2,
-    "riskMul": 0.9,
-    "discount": 0.0014
+  "active": {
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {},
+    "7": {},
+    "8": {},
+    "9": {},
+    "10": {},
+    "11": {},
+    "12": {},
+    "13": {},
+    "14": {},
+    "15": {},
+    "16": {},
+    "17": {},
+    "18": {},
+    "19": {},
+    "20": {},
+    "21": {},
+    "22": {},
+    "23": {},
+    "24": {},
+    "25": {},
+    "26": {},
+    "27": {},
+    "28": {},
+    "29": {},
+    "30": {},
+    "31": {},
+    "32": {},
+    "33": {},
+    "34": {},
+    "35": {},
+    "36": {},
+    "37": {},
+    "38": {},
+    "39": {},
+    "40": {},
+    "41": {},
+    "42": {},
+    "43": {},
+    "44": {},
+    "45": {},
+    "46": {},
+    "47": {},
+    "48": {},
+    "49": {},
+    "50": {}
   },
-  {
-    "id": 4,
-    "name": "SuperTrend ATR Rider",
-    "cat": "Trend & Momentum",
-    "desc": "Volatility-adjusted ATR band above dynamic support.",
-    "logic": "supertrend",
-    "targetMul": 1.35,
-    "riskMul": 0.95,
-    "discount": 0.0018
-  },
-  {
-    "id": 5,
-    "name": "Donchian 20 Breakout",
-    "cat": "Trend & Momentum",
-    "desc": "Turtle breakout above recent rolling tick highs.",
-    "logic": "donchian",
-    "targetMul": 1.4,
-    "riskMul": 1.0,
-    "discount": 0.0008
-  },
-  {
-    "id": 6,
-    "name": "Parabolic SAR Flip",
-    "cat": "Trend & Momentum",
-    "desc": "Accelerating SAR flip indicating fresh impulse.",
-    "logic": "psar",
-    "targetMul": 1.1,
-    "riskMul": 0.8,
-    "discount": 0.0015
-  },
-  {
-    "id": 7,
-    "name": "ADX Trend Strength",
-    "cat": "Trend & Momentum",
-    "desc": "Enters only when directional vigor spikes.",
-    "logic": "adx",
-    "targetMul": 1.25,
-    "riskMul": 0.85,
-    "discount": 0.0012
-  },
-  {
-    "id": 8,
-    "name": "Ichimoku Tenkan-Kijun",
-    "cat": "Trend & Momentum",
-    "desc": "Equilibrium cross above baseline for continuation.",
-    "logic": "ichimoku",
-    "targetMul": 1.3,
-    "riskMul": 0.9,
-    "discount": 0.0016
-  },
-  {
-    "id": 9,
-    "name": "Hull MA Velocity",
-    "cat": "Trend & Momentum",
-    "desc": "Zero-lag MA slope detection for rapid scalps.",
-    "logic": "hma",
-    "targetMul": 0.95,
-    "riskMul": 0.78,
-    "discount": 0.001
-  },
-  {
-    "id": 10,
-    "name": "Momentum ROC Burst",
-    "cat": "Trend & Momentum",
-    "desc": "Rate-of-Change velocity spike across price ticks.",
-    "logic": "roc",
-    "targetMul": 1.15,
-    "riskMul": 0.85,
-    "discount": 0.0013
-  },
-  {
-    "id": 11,
-    "name": "RSI-14 Oversold Snap",
-    "cat": "Mean Reversion",
-    "desc": "Buys depressed readings expecting equilibrium snap-back.",
-    "logic": "rsi_snap",
-    "targetMul": 0.95,
-    "riskMul": 0.8,
-    "discount": 0.002
-  },
-  {
-    "id": 12,
-    "name": "Connors RSI-2 Dip",
-    "cat": "Mean Reversion",
-    "desc": "Ultra-fast pullback inside healthy 24h uptrends.",
-    "logic": "crsi2",
-    "targetMul": 0.85,
-    "riskMul": 0.75,
-    "discount": 0.0016
-  },
-  {
-    "id": 13,
-    "name": "Bollinger Band Bounce",
-    "cat": "Mean Reversion",
-    "desc": "Lower 2-sigma rejection with upward recovery.",
-    "logic": "bb_bounce",
-    "targetMul": 1.0,
-    "riskMul": 0.82,
-    "discount": 0.0018
-  },
-  {
-    "id": 14,
-    "name": "VWAP Deviation Reclaim",
-    "cat": "Mean Reversion",
-    "desc": "Fair-value reclaim after dipping below VWAP.",
-    "logic": "vwap_rec",
-    "targetMul": 1.05,
-    "riskMul": 0.82,
-    "discount": 0.0015
-  },
-  {
-    "id": 15,
-    "name": "Z-Score Statistical Dip",
-    "cat": "Mean Reversion",
-    "desc": "Targets dislocations below -1.5 sigma from mean.",
-    "logic": "zscore",
-    "targetMul": 1.1,
-    "riskMul": 0.85,
-    "discount": 0.0022
-  },
-  {
-    "id": 16,
-    "name": "Keltner Channel Mean",
-    "cat": "Mean Reversion",
-    "desc": "ATR envelope reversion toward midline equilibrium.",
-    "logic": "keltner",
-    "targetMul": 0.95,
-    "riskMul": 0.8,
-    "discount": 0.0015
-  },
-  {
-    "id": 17,
-    "name": "Stochastic %K/%D Cross",
-    "cat": "Mean Reversion",
-    "desc": "Bullish oscillator cross inside lower quartile.",
-    "logic": "stoch",
-    "targetMul": 0.9,
-    "riskMul": 0.78,
-    "discount": 0.0014
-  },
-  {
-    "id": 18,
-    "name": "Williams %R Rebound",
-    "cat": "Mean Reversion",
-    "desc": "Exhaustion reversal from bottom 15% of range.",
-    "logic": "willr",
-    "targetMul": 1.0,
-    "riskMul": 0.8,
-    "discount": 0.0017
-  },
-  {
-    "id": 19,
-    "name": "CCI Extreme Reversal",
-    "cat": "Mean Reversion",
-    "desc": "CCI hook upward from oversold territory.",
-    "logic": "cci",
-    "targetMul": 1.05,
-    "riskMul": 0.84,
-    "discount": 0.0016
-  },
-  {
-    "id": 20,
-    "name": "Pairs-Ratio Anchor",
-    "cat": "Mean Reversion",
-    "desc": "Relative lag vs BTCUSDT micro-trend catch-up.",
-    "logic": "pairs_lag",
-    "targetMul": 1.15,
-    "riskMul": 0.85,
-    "discount": 0.0015
-  },
-  {
-    "id": 21,
-    "name": "Bollinger Squeeze Fire",
-    "cat": "Volatility & Breakout",
-    "desc": "Tight volatility compression right before expansion.",
-    "logic": "bb_squeeze",
-    "targetMul": 1.45,
-    "riskMul": 0.95,
-    "discount": 0.001
-  },
-  {
-    "id": 22,
-    "name": "ATR Expansion Pulse",
-    "cat": "Volatility & Breakout",
-    "desc": "Short-term range abruptly exceeding baseline vol.",
-    "logic": "atr_pulse",
-    "targetMul": 1.35,
-    "riskMul": 0.92,
-    "discount": 0.0011
-  },
-  {
-    "id": 23,
-    "name": "NR7 Narrow Range",
-    "cat": "Volatility & Breakout",
-    "desc": "Narrowest-range breakout anticipation setup.",
-    "logic": "nr7",
-    "targetMul": 1.3,
-    "riskMul": 0.9,
-    "discount": 0.0012
-  },
-  {
-    "id": 24,
-    "name": "Inside-Tick Coil",
-    "cat": "Volatility & Breakout",
-    "desc": "Coiling inside swing high/low preparing to pop.",
-    "logic": "coil",
-    "targetMul": 1.2,
-    "riskMul": 0.85,
-    "discount": 0.001
-  },
-  {
-    "id": 25,
-    "name": "Pivot R1 Breakout",
-    "cat": "Volatility & Breakout",
-    "desc": "Breakout above intraday calculated Pivot R1.",
-    "logic": "pivot_r1",
-    "targetMul": 1.25,
-    "riskMul": 0.88,
-    "discount": 0.0009
-  },
-  {
-    "id": 26,
-    "name": "Opening Range Break",
-    "cat": "Volatility & Breakout",
-    "desc": "Directional resolution outside initial envelope.",
-    "logic": "orb",
-    "targetMul": 1.3,
-    "riskMul": 0.9,
-    "discount": 0.0011
-  },
-  {
-    "id": 27,
-    "name": "Garman-Klass Vol Spike",
-    "cat": "Volatility & Breakout",
-    "desc": "OHLC variance estimator spotting breakout energy.",
-    "logic": "gk_vol",
-    "targetMul": 1.4,
-    "riskMul": 0.95,
-    "discount": 0.0013
-  },
-  {
-    "id": 28,
-    "name": "Choppiness Index Exit",
-    "cat": "Volatility & Breakout",
-    "desc": "Enters when choppiness drops into clean trend.",
-    "logic": "chop_exit",
-    "targetMul": 1.25,
-    "riskMul": 0.88,
-    "discount": 0.0012
-  },
-  {
-    "id": 29,
-    "name": "VWAP Upper Band Break",
-    "cat": "Volatility & Breakout",
-    "desc": "Momentum breakout clearing +1 sigma VWAP.",
-    "logic": "vwap_break",
-    "targetMul": 1.35,
-    "riskMul": 0.92,
-    "discount": 0.0008
-  },
-  {
-    "id": 30,
-    "name": "Flash-Drop Volatility",
-    "cat": "Volatility & Breakout",
-    "desc": "Sudden range wicks recovering above lower quartile.",
-    "logic": "flash_rec",
-    "targetMul": 1.15,
-    "riskMul": 0.85,
-    "discount": 0.0022
-  },
-  {
-    "id": 31,
-    "name": "Whale Quote-Vol Surge",
-    "cat": "Volume & Flow",
-    "desc": "Massive 24h USDT liquidity & active tick flow.",
-    "logic": "whale_vol",
-    "targetMul": 1.1,
-    "riskMul": 0.82,
-    "discount": 0.0012
-  },
-  {
-    "id": 32,
-    "name": "OBV Micro Accumulation",
-    "cat": "Volume & Flow",
-    "desc": "Steady upticks backed by rising liquidity.",
-    "logic": "obv_acc",
-    "targetMul": 1.15,
-    "riskMul": 0.85,
-    "discount": 0.0014
-  },
-  {
-    "id": 33,
-    "name": "MFI Money Flow Dip",
-    "cat": "Volume & Flow",
-    "desc": "Volume-weighted dip seeking smart-money buying.",
-    "logic": "mfi_dip",
-    "targetMul": 1.05,
-    "riskMul": 0.82,
-    "discount": 0.0016
-  },
-  {
-    "id": 34,
-    "name": "Volume-Price Confirm",
-    "cat": "Volume & Flow",
-    "desc": "Green upticks backed by high relative turnover.",
-    "logic": "vp_conf",
-    "targetMul": 1.2,
-    "riskMul": 0.85,
-    "discount": 0.001
-  },
-  {
-    "id": 35,
-    "name": "Chaikin Flow Proxy",
-    "cat": "Volume & Flow",
-    "desc": "Close location within daily range weighted by vol.",
-    "logic": "cmf",
-    "targetMul": 1.1,
-    "riskMul": 0.82,
-    "discount": 0.0013
-  },
-  {
-    "id": 36,
-    "name": "Liquidity Sweep Buy",
-    "cat": "Volume & Flow",
-    "desc": "Stop-hunt absorption near lower 24h quartile.",
-    "logic": "liq_sweep",
-    "targetMul": 1.2,
-    "riskMul": 0.86,
-    "discount": 0.002
-  },
-  {
-    "id": 37,
-    "name": "Relative Volume Leader",
-    "cat": "Volume & Flow",
-    "desc": "Top active USDT pairs avoiding thin slippage.",
-    "logic": "rvol",
-    "targetMul": 0.95,
-    "riskMul": 0.78,
-    "discount": 0.0011
-  },
-  {
-    "id": 38,
-    "name": "Smart Money Absorption",
-    "cat": "Volume & Flow",
-    "desc": "Price stability despite heavy volume near support.",
-    "logic": "sm_abs",
-    "targetMul": 1.15,
-    "riskMul": 0.82,
-    "discount": 0.0015
-  },
-  {
-    "id": 39,
-    "name": "Tick-Velocity Flow",
-    "cat": "Volume & Flow",
-    "desc": "Rapid consecutive price updates signaling algos.",
-    "logic": "tick_vel",
-    "targetMul": 0.9,
-    "riskMul": 0.75,
-    "discount": 0.0009
-  },
-  {
-    "id": 40,
-    "name": "Mid-Cap Rotation Hunt",
-    "cat": "Volume & Flow",
-    "desc": "Fast-moving mid-cap liquidity rotations.",
-    "logic": "midcap",
-    "targetMul": 1.3,
-    "riskMul": 0.9,
-    "discount": 0.0016
-  },
-  {
-    "id": 41,
-    "name": "Dual-Layer AI + Tape",
-    "cat": "AI & Quant",
-    "desc": "Probabilistic Up/Down + exhaustion rejection.",
-    "logic": "dual_ai",
-    "targetMul": 1.1,
-    "riskMul": 0.82,
-    "discount": 0.0014
-  },
-  {
-    "id": 42,
-    "name": "Kelly Optimal Scalp",
-    "cat": "AI & Quant",
-    "desc": "High win-probability micro-edges via Kelly math.",
-    "logic": "kelly",
-    "targetMul": 0.85,
-    "riskMul": 0.72,
-    "discount": 0.0012
-  },
-  {
-    "id": 43,
-    "name": "Sharpe Momentum Filter",
-    "cat": "AI & Quant",
-    "desc": "Return divided by tick volatility ranking.",
-    "logic": "sharpe",
-    "targetMul": 1.15,
-    "riskMul": 0.82,
-    "discount": 0.0013
-  },
-  {
-    "id": 44,
-    "name": "Bayesian Reclaim Prob",
-    "cat": "AI & Quant",
-    "desc": "Dynamic odds update above rolling mean.",
-    "logic": "bayes",
-    "targetMul": 1.05,
-    "riskMul": 0.8,
-    "discount": 0.0014
-  },
-  {
-    "id": 45,
-    "name": "Linear Regression Slope",
-    "cat": "AI & Quant",
-    "desc": "Least-squares slope fit for smooth drift.",
-    "logic": "linreg",
-    "targetMul": 1.2,
-    "riskMul": 0.85,
-    "discount": 0.0012
-  },
-  {
-    "id": 46,
-    "name": "Kalman Smooth Trend",
-    "cat": "AI & Quant",
-    "desc": "Noise-reduced state estimate filtering chop.",
-    "logic": "kalman",
-    "targetMul": 1.1,
-    "riskMul": 0.82,
-    "discount": 0.0013
-  },
-  {
-    "id": 47,
-    "name": "Entropy Low-Noise",
-    "cat": "AI & Quant",
-    "desc": "Orderly directional moves over random spikes.",
-    "logic": "entropy",
-    "targetMul": 1.0,
-    "riskMul": 0.78,
-    "discount": 0.0012
-  },
-  {
-    "id": 48,
-    "name": "Risk-Parity Low-Beta",
-    "cat": "AI & Quant",
-    "desc": "Steady high-cap pairs with tight stop protection.",
-    "logic": "risk_par",
-    "targetMul": 0.8,
-    "riskMul": 0.68,
-    "discount": 0.001
-  },
-  {
-    "id": 49,
-    "name": "Asymmetric R:R Sniper",
-    "cat": "AI & Quant",
-    "desc": "2:1 reward-to-risk pullback continuation.",
-    "logic": "asym_rr",
-    "targetMul": 1.65,
-    "riskMul": 0.82,
-    "discount": 0.002
-  },
-  {
-    "id": 50,
-    "name": "Grand Ensemble Vote",
-    "cat": "AI & Quant",
-    "desc": "Meta-model consensus across Trend, Flow & AI.",
-    "logic": "ensemble",
-    "targetMul": 1.1,
-    "riskMul": 0.8,
-    "discount": 0.0014
+  "history": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": [],
+    "37": [],
+    "38": [],
+    "39": [],
+    "40": [],
+    "41": [],
+    "42": [],
+    "43": [],
+    "44": [],
+    "45": [],
+    "46": [],
+    "47": [],
+    "48": [],
+    "49": [],
+    "50": []
   }
-]
+}
